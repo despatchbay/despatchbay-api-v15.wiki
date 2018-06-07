@@ -7,7 +7,7 @@ The Account Service returns some basic information relating to your account. Cur
 * [GetAccount](#getaccount)
 * [GetAccountBalance](#getaccountbalance)
 * [GetSenderAddresses](#getsenderaddresses)
-* [GetServices](#getservices) *
+* [GetServices](#getservices) _(new)_
 
 ### GetAccount
 
