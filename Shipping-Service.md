@@ -72,6 +72,33 @@ The `GetAvailableCollectionDates` method lists the possible collection dates for
 | ------------------------------------------- | ------------------------------------------------------- |
 | [`SenderAddressType`](#senderaddresstype)<br> (Integer) `CourierID`     | [`ArrayOfCollectionDateType`](#arrayofcollectiondatetype) |
 
+### GetCollection
+
+The `GetCollection` method lists the possible collection dates for a given [`SenderAddressType`](#senderaddresstype)
+
+```wsdl
+<message name="GetCollectionRequest">
+  <part name="CollectionID" type="xsd:string"/>
+</message>
+<message name="GetCollectionResponse">
+  <part name="return" type="tns:CollectionReturnType"/>
+</message>
+
+...
+
+<operation name="GetCollection">
+  <documentation>
+    Returns an existing collection
+  </documentation>
+  <input message="tns:GetCollectionRequest"/>
+  <output message="tns:GetCollectionResponse"/>
+</operation>
+```
+
+| Input                    | Output                                            |
+| ------------------------ | ------------------------------------------------- |
+| (String) `CollectionID` |  [`CollectionreturnType`](#collectionreturntype)  |
+
 ### AddShipment
 
 The `AddShipment` method creates a new shipment in Despatch Bay.
