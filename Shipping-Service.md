@@ -153,6 +153,33 @@ The `AddShipment` method creates a new shipment in Despatch Bay.
 
 > **Note:** The ServiceID element of [`ShipmentRequestType`](#shipmentrequesttype) is mandatory for this call. A valid service ID must be passed. 
 
+### BookShipments
+
+The `BookShipments` method books one or more shipments.
+
+```wsdl
+<message name="BookShipmentsRequest">
+  <part name="ShipmentIDs" type="tns:ArrayOfShipmentID" />
+</message>
+<message name="BookShipmentsResponse">
+  <part name="return" type="tns:ArrayOfShipmentReturnType" />
+</message>
+
+...
+
+<operation name="BookShipments">
+  <documentation>
+    Books existing shipments if they have not already been booked
+  </documentation>
+  <input message="tns:BookShipmentsRequest"/>
+  <output message="tns:BookShipmentsResponse"/>
+</operation>
+```
+
+| Input                                         | Output                                                     |
+| --------------------------------------------- | ---------------------------------------------------------- |
+| [`ArrayOfShipmentIDs`](#arrayofshipmentids)   | [`ArrayOfShipmentReturnType`](#arrayofshipmentreturntype)  |
+
 ### GetShipment
 
 The `GetShipment` method returns an existing shipment from Despatch Bay
@@ -221,7 +248,7 @@ The `CancelShipment` method attempts to cancel an existing shipment. Shipment ca
 * [SenderAddressType](#senderaddresstype)
 * [ShipmentRequestType](#shipmentrequesttype)
 * [ShipmentReturnType](#shipmentreturntype)
-
+* [ArrayOfShipmentReturnType](#arrayofshipmentreturntype)
 
 ### AddressType
 
@@ -563,3 +590,17 @@ The `ShipmentReturnType` object represents a shipment within Despatch Bay
 | `IsDelivered`        | Boolean                                         | Whether the shipment has been delivered
 | `IsCancelled`        | Boolean                                         | Whether the shipment has been cancelled
 | `LabelsURL`          | String                                          | Documents API URL for retreiving labels
+
+### ArrayOfShipmentReturnType
+
+`ArrayOfShipmentReturnType` is an array of [`ShipmentReturnType`](#shipmentreturntype) objects
+
+```wsdl
+<xsd:complexType name="ArrayOfShipmentReturnType">
+  <xsd:complexContent>
+    <xsd:restriction base="SOAP-ENC:Array">
+      <xsd:attribute ref="SOAP-ENC:arrayType" wsdl:arrayType="tns:ShipmentReturnType[]"/>
+    </xsd:restriction>
+  </xsd:complexContent>
+</xsd:complexType>
+```
