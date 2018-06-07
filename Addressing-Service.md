@@ -4,13 +4,15 @@ http://api.despatchbay.com/soap/v15/addressing?wsdl
 
 The Addressing Service allows you to search for UK addresses which can subsequently be fed into the [Shipping Service](../Shipping-Service) to create labels. Each address is uniquely identified by an `AddressKey`
 
-> **Note**: The Addressing Service methods work only with UK addresses identified by Royal Mail postcodes. This includes The Isle of Man (IM postcodes), Channel Islands (JE & GY postcodes) and Northern Ireland (BT postcodes) but excludes the Republic of Ireland. Whilst Despatch Bay will accept Eircodes for Republic of Ireland addresses, there is currently no Eirecode lookup or validation in Despatch Bay.
-
 ## Methods
 
 * [FindAddress](#findaddress)
 * [GetAddressByKey](#getaddressbykey)
 * [GetAddressKeysByPostcode](#getaddresskeysbypostcode)
+
+> **Note**: The Addressing Service methods work only with UK addresses identified by Royal Mail postcodes. This includes The Isle of Man (IM postcodes), Channel Islands (JE & GY postcodes) and Northern Ireland (BT postcodes) but excludes the Republic of Ireland. 
+
+> Whilst Despatch Bay will accept Eircodes for Republic of Ireland addresses, there is currently no Eircode lookup or validation in Despatch Bay. If you would like to discuss Eircode support please [get in touch](https://despatchbay.com/help-and-advice)
 
 ### FindAddress
 
