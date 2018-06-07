@@ -1,0 +1,54 @@
+# Despatch Bay SOAP API v15 #
+
+To access and manage your Despatch Bay (www.despatchbay.com) account using the Despatch Bay API, you build a client application that connects to one or more of the provided web services. While each service can be used independently, most real-world scenarios require that a client application uses multiple services.
+
+The core messaging technology for the Despatch Bay API is [SOAP](https://en.wikipedia.org/wiki/SOAP), which is an XML and HTTP-based protocol supported by most programming languages and frameworks. 
+
+> In addition to this SOAP API is there is an HTTP API for retrieving label PDFs [PDF Labels API 1.0.1](https://cdn.despatchbay.com/files/documentation/despatch-bay-pdf-labels-web-service.pdf)
+
+## Authentication
+The web services are secured by means of [HTTP Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). 
+
+Within the Despatch Bay API settings control panel ([despatchbay.com/account/api-integration](https://despatchbay.com/account/api-integration)) it is possible to generate one or more sets of API credentials. A single set of API credentials consists of two tokens, an `apiuser` and an `apikey`. These tokens must be used as the values of `login` and `password` respectively when authenticating against the API. 
+
+Example using the native PHP SoapClient
+
+```php
+$apiuser = 'YOUR_API_USER';
+$apikey = 'YOUR_API_KEY';
+$soapUrl = "https://api.despatchbay.com/soap/v15/shipping?wsdl";
+$soapOptions = array ('login' => $apiuser,'password' => $apikey);
+$client = new SoapClient($soapUrl, $soapOptions);
+```
+
+For more details on how to use HTTP Basic Authentication with SOAP you should consult the documentation for your chosen SOAP client.
+
+## Rate Limiting
+
+To ensure quality of service for all customers we have implemented a system of rate limiting within each of the services. Each service has a rate limiting window and a corresponding maximum number of requests. 
+
+None of the services currently support returning rate limiting headers so your application will need to monitor it's own usage in order to prevent running into rate limits. When a rate limit is exceeded, the service will return `HTTP/1.1 429 Too Many Requests`
+
+### Rate Limits
+
+| Service    | Window | Max Requests |
+| ---------- | ------ | ------------ |
+| Account    | 1 hour | 60           |
+| Addressing | 1 min  | 2            |
+| Shipping   | 1 min  | 60           |
+| Tracking   | 1 min  | 10           |
+
+> **Note:** If you would like to discuss increased rate limits with us, please get in touch. We will assess requests for increased limits on a case by case basis. 
+
+## DateTime Format and Time Zone
+
+Despatch Bay uses the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) combined format for dateTime stamps being submitted to and returned from the API. Please be sure to submit all dateTime values as `yyyy-mm-dd hh:mm:ss` (24 hour notation). Example - `2016-11-29 23:59:59`
+
+The time zone represented in all API responses is `Europe/London`. We ask that you make any time zone conversions before submitting DateTime data to the Despatch Bay API.
+
+## Services
+
+* [Account Service](Account-Service)
+* [Addressing Service](Addressing-Service)
+* [Shipping Service](Shipping-Service)
+* [Tracking Service](Tracking-Service)
