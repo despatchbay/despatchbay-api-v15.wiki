@@ -178,7 +178,7 @@ The `BookShipments` method books one or more shipments.
 
 | Input                                         | Output                                                     |
 | --------------------------------------------- | ---------------------------------------------------------- |
-| [`ArrayOfShipmentIDs`](#arrayofshipmentids)   | [`ArrayOfShipmentReturnType`](#arrayofshipmentreturntype)  |
+| [`ArrayOfShipmentID`](#arrayofshipmentid)   | [`ArrayOfShipmentReturnType`](#arrayofshipmentreturntype)  |
 
 ### GetShipment
 
@@ -600,6 +600,20 @@ The `ShipmentReturnType` object represents a shipment within Despatch Bay
   <xsd:complexContent>
     <xsd:restriction base="SOAP-ENC:Array">
       <xsd:attribute ref="SOAP-ENC:arrayType" wsdl:arrayType="tns:ShipmentReturnType[]"/>
+    </xsd:restriction>
+  </xsd:complexContent>
+</xsd:complexType>
+```
+
+### ArrayOfShipmentID
+
+`ArrayOfShipmentID` is an array of String
+
+```wsdl
+<xsd:complexType name="ArrayOfShipmentID">
+  <xsd:complexContent>
+    <xsd:restriction base="SOAP-ENC:Array">
+      <xsd:attribute ref="SOAP-ENC:arrayType" wsdl:arrayType="xsd:string[]"/>
     </xsd:restriction>
   </xsd:complexContent>
 </xsd:complexType>
