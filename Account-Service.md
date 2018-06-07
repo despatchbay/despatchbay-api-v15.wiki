@@ -84,7 +84,7 @@ The `GetSenderAddresses` method returns a list of sender addresses relating to t
 
 ### GetServices
 
-The `GetServices` method returns a list of shipping services which are available to your account.
+The `GetServices` method returns a list of shipping services which are available to your account. **Warning:** This is a utility method intended to communicate all possible shipping services available for use. Service capability must be checked using the methods in a Shipping Service before attempting to utilise a shipping service.
 
 > **Hint:** This method is _new_ in API version 15
 
