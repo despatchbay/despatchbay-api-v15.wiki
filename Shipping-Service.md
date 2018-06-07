@@ -74,7 +74,7 @@ The `GetAvailableCollectionDates` method lists the possible collection dates for
 
 ### GetCollection
 
-The `GetCollection` method lists the possible collection dates for a given [`SenderAddressType`](#senderaddresstype)
+The `GetCollection` method returns the details of a single collection
 
 ```wsdl
 <message name="GetCollectionRequest">
