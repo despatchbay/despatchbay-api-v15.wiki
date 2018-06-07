@@ -97,7 +97,32 @@ The `GetCollection` method returns the details of a single collection
 
 | Input                    | Output                                            |
 | ------------------------ | ------------------------------------------------- |
-| (String) `CollectionID` |  [`CollectionreturnType`](#collectionreturntype)  |
+| (String) `CollectionID` |  [`CollectionreturnType`](#collectionreturntype)   |
+
+### GetCollections
+
+The `GetCollections` method returns the details of all upcoming collections
+
+```wsdl
+<message name="GetCollectionsRequest"></message>
+<message name="GetCollectionsResponse">
+  <part name="return" type="tns:ArrayOfCollectionReturnType" />
+</message>
+
+...
+
+<operation name="GetCollections">
+  <documentation>
+    Returns existing active collections
+  </documentation>
+  <input message="tns:GetCollectionsRequest"/>
+  <output message="tns:GetCollectionsResponse"/>
+</operation>
+```
+
+| Input | Output                                                          |
+| ----- | --------------------------------------------------------------- |
+| None  | [`ArrayOfCollectionReturnType`](#arrayofcollectionreturntype)   |
 
 ### AddShipment
 
@@ -258,13 +283,13 @@ The `CollectionReturnType` object represents a collection
 
 ### ArrayOfCollectionReturnType
 
-`ArrayOfCollectionDateType` is an array of [`CollectionDateType`](#collectiondatetype) objects
+`ArrayOfCollectionReturnType` is an array of [`CollectionReturnType`](#collectionreturntype) objects
 
 ```wsdl
-<xsd:complexType name="ArrayOfCollectionDateType">
+<xsd:complexType name="ArrayOfCollectionReturnType">
   <xsd:complexContent>
     <xsd:restriction base="SOAP-ENC:Array">
-      <xsd:attribute ref="SOAP-ENC:arrayType" wsdl:arrayType="tns:CollectionDateType[]"/>
+      <xsd:attribute ref="SOAP-ENC:arrayType" wsdl:arrayType="tns:CollectionReturnType[]"/>
     </xsd:restriction>
   </xsd:complexContent>
 </xsd:complexType>
