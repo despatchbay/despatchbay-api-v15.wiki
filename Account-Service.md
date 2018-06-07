@@ -236,6 +236,7 @@ The `CourierType` object represents a shipping courier
 <xsd:complexType name="ServiceType">
   <xsd:all>
     <xsd:element name="ServiceID" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+    <xsd:element name="Format" type="xsd:string" minOccurs="1" maxOccurs="1"/>
     <xsd:element name="Name" type="xsd:string" minOccurs="1" maxOccurs="1"/>
     <xsd:element name="Cost" type="xsd:float" minOccurs="0" maxOccurs="1"/>
     <xsd:element name="Courier" type="tns:CourierType" minOccurs="1" maxOccurs="1"/>
@@ -246,6 +247,7 @@ The `CourierType` object represents a shipping courier
 | Element Name       | Type                        | Description
 | ------------------ | --------------------------- | -----------
 | `ServiceID`        | Integer                     | An ID representing the service
+| `Format`           | String                      | Either `PARCEL`, `PACKET`, `LARGE_LETTER` or `PALLET`
 | `Name`             | String                      | The name of the service 
 | `Cost`             | String                      | The cost of the service (in Despatch Bay credits)
 | `Courier`          | [CourierType](#couriertype) | The courier which provides this service
