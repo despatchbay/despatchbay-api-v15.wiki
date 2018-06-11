@@ -249,7 +249,7 @@ The `CourierType` object represents a shipping courier
 | `ServiceID`        | Integer                     | An ID representing the service
 | `Format`           | String                      | Either `PARCEL`, `PACKET`, `LARGE_LETTER` or `PALLET`
 | `Name`             | String                      | The name of the service 
-| `Cost`             | String                      | The cost of the service (in Despatch Bay credits)
+| `Cost`             | String                      | Within the Account Service the `Cost` field is never populated
 | `Courier`          | [CourierType](#couriertype) | The courier which provides this service
 
 ### ArrayOfServiceType
