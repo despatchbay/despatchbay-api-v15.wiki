@@ -126,8 +126,6 @@ The `GetCollections` method returns the details of all upcoming collections
 
 The `AddShipment` method creates a new shipment in Despatch Bay.
 
-> **Note:** The Shipping API does not currently support downloading labels. If you require labels please see the [PDF Labels Web Service](https://cdn.despatchbay.com/files/documentation/despatch-bay-pdf-labels-web-service.pdf) documentation.
-
 ```wsdl
 <message name="AddShipmentRequest">
   <part name="Shipment" type="tns:ShipmentRequestType"/>
