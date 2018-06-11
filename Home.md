@@ -4,8 +4,6 @@ To access and manage your Despatch Bay (www.despatchbay.com) account using the D
 
 The core messaging technology for the Despatch Bay API is [SOAP](https://en.wikipedia.org/wiki/SOAP), which is an XML and HTTP-based protocol supported by most programming languages and frameworks. 
 
-> In addition to this SOAP API is there is an HTTP API for retrieving label PDFs [PDF Labels API 1.0.1](https://cdn.despatchbay.com/files/documentation/despatch-bay-pdf-labels-web-service.pdf)
-
 ## Authentication
 The web services are secured by means of [HTTP Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). 
 
