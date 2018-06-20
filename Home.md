@@ -44,9 +44,15 @@ Despatch Bay uses the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) combine
 
 The time zone represented in all API responses is `Europe/London`. We ask that you make any time zone conversions before submitting DateTime data to the Despatch Bay API.
 
-## Services
+## SOAP API Services
 
 * [Account Service](Account-Service)
 * [Addressing Service](Addressing-Service)
 * [Shipping Service](Shipping-Service)
 * [Tracking Service](Tracking-Service)
+
+## Generating Labels
+
+The [Documents API](../Documents-API) works in conjunction with the SOAP to provide labels in PDF or Base64 format for your application to consume.
+
+For more information please see [Documents API](../Documents-API)
