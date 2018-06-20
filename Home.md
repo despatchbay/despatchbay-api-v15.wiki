@@ -55,4 +55,6 @@ The time zone represented in all API responses is `Europe/London`. We ask that y
 
 The [Documents API](Documents-API) works in conjunction with the SOAP to provide labels in PDF or Base64 format for your application to consume.
 
+![](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgTGFiZWwgR2VuZXJhdGlvbiBTZXF1ZW5jZQoKWW91LT5TT0FQIEFQSTogQWRkU2hpcG1lbnQKbm90ZSBvdmVyIAAWCk5ldyBzABoHIGlzIGFjY2VwdGVkCgA7CC0-WW91OiAkAB0ISWQAUxBCb29rAFwIcyAoAB8LKQBeFSRkb2N1AEUGIGlzIGcAgUAGAGATAB4KAIFQBkQAMQdzADYSLyAkZm9ybWF0IC8gJGxheW91dAoAIg0AgUEGAIIzBXMgUERGIG9yIEJhc2U2NA&s=modern-blue)
+
 For more information please see [Documents API](Documents-API)
