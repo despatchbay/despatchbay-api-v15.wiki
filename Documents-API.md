@@ -1,22 +1,21 @@
+> **The Documents API is not part of the Despatch Bay SOAP API but acts as a companion API to it**
+
+> The Documents API supersedes the PDF Labels Webservice. It provides all the features of the old service whilst adding support for manifests.
 The Despatch Bay Documents API provides a means of programatically requesting label and manifest documents relating to shipments and collections in Despatch Bay.
 
-The Documents API supersedes the PDF Labels Webservice. It provides all the features of the old service whilst adding support for manifests.
+
 
 ## Endpoints
 The Documents API is composed of two endpoints
 ### Labels
 https://api.despatchbay.com/documents/v1/labels
 
-The labels endpoint returns one or more labels relating either to one or more shipments or to a single collection.
-
-For more information about labels see [Working with Labels](#working-with-labels)
+The labels endpoint allows a client to obtain one or more shipping labels relating either to one or more shipments or to a single collection. For more information about labels see [Working with Labels](#working-with-labels)
 
 ### Manifests
 https://api.despatchbay.com/documents/v1/manifests
 
-The manifests endpoint returns a manifest document relating to a single collection
-
-For more information about manifests see [Working with Manifests](#working-with-manifests)
+The manifests endpoint allows a client to obtain a manifest document relating to a single Despatch Bay collection. For more information about manifests see [Working with Manifests](#working-with-manifests)
 
 ## Working with Labels
 
