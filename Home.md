@@ -53,6 +53,6 @@ The time zone represented in all API responses is `Europe/London`. We ask that y
 
 ## Generating Labels
 
-The [Documents API](../Documents-API) works in conjunction with the SOAP to provide labels in PDF or Base64 format for your application to consume.
+The [Documents API](Documents-API) works in conjunction with the SOAP to provide labels in PDF or Base64 format for your application to consume.
 
-For more information please see [Documents API](../Documents-API)
+For more information please see [Documents API](Documents-API)
