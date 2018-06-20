@@ -27,9 +27,9 @@ The labels endpoint supports the fetching of labels relating to either
 ### Document IDs
 A document ID identifies either a shipment or a collection and can be used to obtain labels and/or manifest documents.
 
-Document IDs are obtained from the Despatch Bay API's [Shipping Service](../Shipping-Service)
+Document IDs are obtained from the Despatch Bay API's [Shipping Service](Shipping-Service)
 
-Document IDs are only generated once a shipment has been booked using the [BookShipments](../Shipping-Service#bookshipments) call in the Despatch Bay API's [Shipping Service](../Shipping-Service)
+Document IDs are only generated once a shipment has been booked using the [BookShipments](Shipping-Service#bookshipments) call in the Despatch Bay API's [Shipping Service](Shipping-Service)
 
 **Important:** Your document IDs must be considered secret. You should never reveal your document IDs to an end user or direct an end user directly to a Documents API endpoint. Rather the Documents API should be used internally by your application to obtain documents for use by you or your end user indirectly.
 
