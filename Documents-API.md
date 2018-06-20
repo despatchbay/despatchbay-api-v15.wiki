@@ -83,7 +83,7 @@ It is acceptable to store generated labels for future use but care should be tak
 no label is inadvertently used more than once. Once a label has been printed and used
 it should be put beyond use. 
 
-Neither Despatch Bay nor our partner couriers will be held responsible for issues arising from duplicate labels entering the network. Duplicate labels may cause delayed, misrouted or lost items and upon detection by our partner couriers your account may be subject to penalties or closure.
+> **Warning:** Neither Despatch Bay nor our partner couriers will be held responsible for issues arising from duplicate labels entering the network. Duplicate labels may cause delayed, misrouted or lost items and upon detection by our partner couriers your account may be subject to penalties or closure.
 
 ## Working with Manifests
 
