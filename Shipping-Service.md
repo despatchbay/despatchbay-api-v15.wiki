@@ -153,7 +153,7 @@ The `AddShipment` method creates a new shipment in Despatch Bay.
 
 The `BookShipments` method books one or more shipments. Booking finalises a shipment and charges the shipment cost to your Despatch Bay account. 
 
-When a shipment is booked, a Document ID is generated. The Document ID can be used in conjunction with the [Documents API](../Documents-API) in order to retrieve the labels for the shipment.
+When a shipment is booked, a Document ID is generated. The Document ID can be used in conjunction with the [Documents API](Documents-API) in order to retrieve the labels for the shipment.
 
 ```wsdl
 <message name="BookShipmentsRequest">
