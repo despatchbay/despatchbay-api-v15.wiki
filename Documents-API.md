@@ -1,5 +1,7 @@
 The Despatch Bay Documents API provides a means of programatically requesting label and manifest documents relating to shipments and collections in Despatch Bay.
 
+The Documents API supersedes the PDF Labels Webservice. It provides all the features of the old service whilst adding support for manifests.
+
 ## Endpoints
 The Documents API is composed of two endpoints
 ### Labels
