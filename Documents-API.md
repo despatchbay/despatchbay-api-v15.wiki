@@ -103,4 +103,4 @@ It is necessary to pass a `format` parameter, either `pdf` or `base64`
 
 **Example URL:**
 
-https://api.despatchbay.com/documents/v1/manifests/{collection_document_id}?format=pdf&layout=1A6
+https://api.despatchbay.com/documents/v1/manifests/{collection_document_id}?format=pdf
