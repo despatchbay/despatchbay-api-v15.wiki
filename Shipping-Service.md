@@ -576,7 +576,7 @@ The `ShipmentReturnType` object represents a shipment within Despatch Bay
 | Element Name         | Type                                            | Description
 | -------------------- | ----------------------------------------------- | -----------
 | `ShipmentID`         | String                                          | The Despatch Bay shipment ID
-| `ShipmentDocumentID` | String                                          | The Document ID for use with the [Documents API](../Documents-API) in order to obtain labels for the shipment. _Populated only for shipments which have been booked_.
+| `ShipmentDocumentID` | String                                          | The Document ID for use with the [Documents API](Documents-API) in order to obtain labels for the shipment. _Populated only for shipments which have been booked_.
 | `CollectionID`       | String                                          | The ID of the collection the shipment is part of
 | `ServiceID`          | Integer                                         | The service ID
 | `Parcels`            | [ArrayOfParcelType](#arrayofparceltype)         | An array of parcels
@@ -587,7 +587,7 @@ The `ShipmentReturnType` object represents a shipment within Despatch Bay
 | `IsDespatched`       | Boolean                                         | Whether the shipment is despatched
 | `IsDelivered`        | Boolean                                         | Whether the shipment has been delivered
 | `IsCancelled`        | Boolean                                         | Whether the shipment has been cancelled
-| `LabelsURL`          | String                                          | This is a fully formed url to the [Documents API](../Documents-API) which can be used to fetch labels for the shipment using the default layout for the account. Alternatively the `ShipmentDocumentID` can be used to form your own custom requests to the [Documents API](../Documents-API). _Populated only for shipments which have been booked_.
+| `LabelsURL`          | String                                          | This is a fully formed url to the [Documents API](Documents-API) which can be used to fetch labels for the shipment using the default layout for the account. Alternatively the `ShipmentDocumentID` can be used to form your own custom requests to the [Documents API](Documents-API). _Populated only for shipments which have been booked_.
 
 ### ArrayOfShipmentReturnType
 
