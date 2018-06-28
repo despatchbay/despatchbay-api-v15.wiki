@@ -6,20 +6,20 @@ The Despatch Bay Documents API provides a means of programatically requesting la
 
 
 ## Endpoints
-The Documents API is composed of two endpoints
+The Documents API is composed of two endpoints.
 ### Labels
 `https://api.despatchbay.com/documents/v1/labels`
 
-The labels endpoint allows a client to obtain one or more shipping labels relating either to one or more shipments or to a single collection. For more information about labels see [Working with Labels](#working-with-labels)
+The labels endpoint allows a client to obtain one or more shipping labels relating either to one or more shipments or to a single collection. For more information about labels see [Working with Labels](#working-with-labels).
 
-### Manifests
-`https://api.despatchbay.com/documents/v1/manifests`
+### Manifest
+`https://api.despatchbay.com/documents/v1/manifest`
 
-The manifests endpoint allows a client to obtain a manifest document relating to a single Despatch Bay collection. For more information about manifests see [Working with Manifests](#working-with-manifests)
+The manifest endpoint allows a client to obtain a manifest document relating to a single Despatch Bay collection. For more information about manifests see [Working with Manifests](#working-with-manifests).
 
 ## Working with Labels
 
-The labels endpoint supports the fetching of labels relating to either
+The labels endpoint supports the fetching of labels relating to either:
 
 * [A single shipment](#obtaining-labels-for-a-single-shipment)
 * [Multiple shipments](#obtaining-labels-for-multiple-shipments)
@@ -28,9 +28,9 @@ The labels endpoint supports the fetching of labels relating to either
 ### Document IDs
 A document ID identifies either a shipment or a collection and can be used to obtain labels and/or manifest documents.
 
-Document IDs are obtained from the Despatch Bay API's [Shipping Service](Shipping-Service)
+Document IDs are obtained from the Despatch Bay API's [Shipping Service](Shipping-Service).
 
-Document IDs are only generated once a shipment has been booked using the [BookShipments](Shipping-Service#bookshipments) call in the Despatch Bay API's [Shipping Service](Shipping-Service)
+Document IDs are only generated once a shipment has been booked and paid for, eg. using the [BookShipments](Shipping-Service#bookshipments) call in the Despatch Bay API's [Shipping Service](Shipping-Service).
 
 > **Important:** Your document IDs must be considered secret. You should never reveal your document IDs to an end user or send an end user directly to a Documents API endpoint. Rather the Documents API should be used internally by your application to obtain documents for use by you or your end user indirectly.
 
@@ -87,7 +87,7 @@ it should be put beyond use.
 
 ## Working with Manifests
 
-A manifest document is a itemised list of parcels included in a single collection. For some couriers this document may act as a collection receipt whilst for others it is merely for your own reference. The manifests endpoint supports the fetching of manifest documents relating to a single collection.
+A manifest document is an itemised list of parcels included in a single collection. For some couriers this document may act as a collection receipt whilst for others it is merely for your own reference. The manifests endpoint supports the fetching of manifest documents relating to a single collection.
 
 ### Manifest Parameters
 
