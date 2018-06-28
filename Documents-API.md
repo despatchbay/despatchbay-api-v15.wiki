@@ -38,8 +38,8 @@ Document IDs are only generated once a shipment has been booked and paid for, eg
 
 | Parameter | Accepted values       | Required | Description                                                                                                            |
 |-----------|-----------------------|:--------:|------------------------------------------------------------------------------------------------------------------------|
-| format    | `pdf` or `base64`     |     Y    | `pdf` returns an `application/pdf` document <br> `base64` returns a base64 string encoding of an `application/pdf` document |
-| layout    | `1A6`, `1A4` or `2A4` |     N    | `1A6` produces an A6 label on an A6 page <br> `1A4` produces a document with one A6 label image set within each A4 landscape page <br> `2A4` produces a document with two A6 label images set within each A4 landscape page <br> **If this parameter is omitted then the default layout preference for the Despatch Bay account will be used.** We would always recommend explicitly setting the layout parameter as the default preference can be changed by the account owner at any time through the Despatch Bay control panel         |
+| format    | `pdf` or `base64`     |     N    | `pdf` (default) returns an `application/pdf` document <br> `base64` returns a base64 string encoding of an `application/pdf` document |
+| layout    | `1A6`, `1A4` or `2A4` |     Y    | `1A6` produces an A6 label on an A6 page <br> `1A4` produces a document with one A6 label image set within each A4 landscape page <br> `2A4` produces a document with two A6 label images set within each A4 landscape page  |
 
 > **Tip:** It is important to note that shipment can contain multiple parcels and that some international services may actually return more than one label per parcel. Therefore the number of pages returned should never be assumed.
 
