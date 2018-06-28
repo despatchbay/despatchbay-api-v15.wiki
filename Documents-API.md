@@ -103,4 +103,4 @@ It is possible to pass a `format` parameter, either `pdf` or `base64` to explici
 
 **Example URL:**
 
-`https://api.despatchbay.com/documents/v1/manifests/{collection_document_id}?format=pdf`
+`https://api.despatchbay.com/documents/v1/manifest/{collection_document_id}?format=pdf`
