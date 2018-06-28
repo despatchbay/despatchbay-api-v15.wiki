@@ -45,7 +45,7 @@ Document IDs are only generated once a shipment has been booked and paid for, eg
 
 ### Obtaining labels for a single shipment
 
-To obtain the labels for a single shipment you must pass the Document ID of the shipment to the labels endpoint. This method of obtaining labels is most suited to a use case whereby labels are printed one at a time immediately or soon after booking. It is necessary to pass a `format` parameter, either `pdf` or `base64` and you may pass a `layout` parameter if you wish to specify a particular layout option.
+To obtain the labels for a single shipment you must pass the Document ID of the shipment to the labels endpoint. This method of obtaining labels is most suited to a use case whereby labels are printed one at a time immediately or soon after booking. It is possible to pass an explicit `format` parameter, either `pdf` or `base64` and you must pass a `layout` parameter to specify a particular page layout for your labels.
 
 **Example URL:**
 
@@ -55,7 +55,7 @@ To obtain the labels for a single shipment you must pass the Document ID of the 
 
 To obtain the labels for multiple shipment you can pass a comma-separated list of Document IDs to the labels endpoint. Please note however that this method is not recommended for large numbers of document ids as you may run into maximum URL length issues.
 
-It is necessary to pass a `format` parameter, either `pdf` or `base64` and you may pass a `layout` parameter if you wish to specify a particular layout option.
+It is possible to pass an explicit `format` parameter, either `pdf` or `base64` and you must pass a `layout` parameter to specify a particular page layout for your labels.
 
 **Example URL:**
 
@@ -65,7 +65,7 @@ It is necessary to pass a `format` parameter, either `pdf` or `base64` and you m
 
 To obtain all the labels for a single collection you can pass the Document ID of a collection to the labels endpoint. This method of obtaining labels is most suited to a use case where labels are booked throughout the day and printed en masse before collection.
 
-It is necessary to pass a `format` parameter, either `pdf` or `base64` and you may pass a `layout` parameter if you wish to specify a particular layout option.
+It is possible to pass an explicit `format` parameter, either `pdf` or `base64` and you must pass a `layout` parameter to specify a particular page layout for your labels.
 
 **Example URL:**
 
@@ -99,7 +99,7 @@ A manifest document is an itemised list of parcels included in a single collecti
 
 To obtain the manifest document for a single collection you can pass the Document ID of a collection to the manifests endpoint. 
 
-It is necessary to pass a `format` parameter, either `pdf` or `base64`
+It is possible to pass a `format` parameter, either `pdf` or `base64` to explicitly set the response format. If no `format` parameter is set then the default format of `pdf` will be used.
 
 **Example URL:**
 
