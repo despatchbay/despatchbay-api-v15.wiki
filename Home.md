@@ -38,6 +38,25 @@ None of the services currently support returning rate limiting headers so your a
 
 > **Note:** If you would like to discuss increased rate limits with us, please get in touch. We will assess requests for increased limits on a case by case basis. 
 
+## Identifying Your Application
+
+Please consider setting a custom user agent string which will identify your application when making requests to the Despatch Bay API. This especially applies if you are building a 3rd party integration which will be used by others. Setting a unique user agent string which identifies your application will help us to provide better technical support for you and your users should the need arise.
+
+Information to consider including in your user agent string
+
+* The name of your application
+* The version number of your application
+* Information about the operating system and runtime environment
+* A technical support email address 
+
+Examples of custom user agents strings might be
+
+`Acme Magento Extension 1.0.2; PHP-SOAP/5.5.9-1ubuntu4.25`
+
+`Bob's Bargain Web Shop; development@bobsbargainwebshop.co.uk`
+
+`WarehouseWizard 6.2; Mozilla/4.0 (compatible; MSIE 6.0; MS Web Services Client Protocol 4.0.30319.42000)`
+
 ## DateTime Format and Time Zone
 
 Despatch Bay uses the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) combined format for dateTime stamps being submitted to and returned from the API. Please be sure to submit all dateTime values as `yyyy-mm-dd hh:mm:ss` (24 hour notation). Example - `2016-11-29 23:59:59`
