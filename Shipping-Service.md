@@ -494,7 +494,11 @@ The `RecipientAddress` object represents a recipient's address
 
 ### SenderAddressType
 
-The `SenderAddress` object represents a sender's address
+The `SenderAddress` object represents the address of the sender of a shipment. Any valid UK address can be supplied within SenderAddress.
+
+However, If you wish to use one of your registered collection addresses it is important to set the `SenderAddressID` to the ID of your registered sender address. This is particularly important if you have previously arranged a collection schedule with us. 
+
+It is possible to obtain a full list of your registered sender addresses from the [GetSenderAddresses](https://github.com/despatchbay/despatchbay-api-v15/wiki/Account-Service#getsenderaddresses) call.
 
 ```wsdl
 <xsd:complexType name="SenderAddressType">
