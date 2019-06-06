@@ -39,7 +39,7 @@ Document IDs are only generated once a shipment has been booked and paid for, eg
 | Parameter | Accepted values       | Required | Description                                                                                                            |
 |-----------|-----------------------|:--------:|------------------------------------------------------------------------------------------------------------------------|
 | `format`    | `pdf`, `pdf_base64` or `png_base64`     |     N    | `pdf` (default) returns an `application/pdf` document <br> `pdf_base64` returns a base64 string encoding of an `application/pdf` document <br> `png_base64` returns a json array of base64 encoded pngs |
-| `layout`    | `1A6`, `1A4` or `2A4` |     Y    | `1A6` (default) produces an A6 label on an A6 page <br> `1A4` produces a document with one A6 label image set within each A4 landscape page <br> `2A4` produces a document with two A6 label images set within each A4 landscape page  |
+| `layout`    | `1A6`, `1A4` or `2A4` |     N    | `1A6` (default) produces an A6 label on an A6 page <br> `1A4` produces a document with one A6 label image set within each A4 landscape page <br> `2A4` produces a document with two A6 label images set within each A4 landscape page  |
 | `dpi`    | any integer value between `72` and `300` |     N    | Only applicable when the `format` is `png_base64`  . The default dpi value is `300`|
 
 > **Tip:** It is important to note that shipment can contain multiple parcels and that some international services may actually return more than one label per parcel. Therefore the number of pages returned should never be assumed.
